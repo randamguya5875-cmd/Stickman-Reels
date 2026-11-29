@@ -1,0 +1,7 @@
+{
+  "name": "test_reel",
+  "scenes": [
+    {"seconds": 3, "background": "#1a1a2e", "caption": "Hello, this is my first reel"},
+    {"seconds": 3, "background": "#3b0d0d", "caption": "It works!"}
+  ]
+}
