@@ -1,3 +1,4 @@
+.github/workflows/render.yml
 name: Render reel
 on:
   workflow_dispatch:
